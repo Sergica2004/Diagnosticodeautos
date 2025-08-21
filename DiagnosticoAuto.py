@@ -1,3 +1,6 @@
+#Sergio Andres Narvaez Cachaya
+
+
 class Regla:
     def __init__(self, condiciones, conclusion):
         self.condiciones = condiciones
@@ -56,3 +59,6 @@ if __name__ == "__main__":
     # Diagnóstico
     print("\n=== RESULTADO DEL DIAGNÓSTICO ===")
     print(sistema.diagnosticar(sintomas))
+
+
+#Sergio Andres Narvaez Cachaya
